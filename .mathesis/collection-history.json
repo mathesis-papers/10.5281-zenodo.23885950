@@ -16,6 +16,9 @@
     "versions/v2/manuscript/mixed-state-inverse-sumset/verify.py": "ad57304a86b031906760cd22c9ec601725ad9ca70964e850aa76b6f4745b8b3e",
     "versions/v2/paper.json": "f702342836238a42fdaa2bb339184498912f9a6c64d964f795c4809e042fceaf",
     "versions/v2/paper.pdf": "b4b28d1bd7cda426d37481e91318edf131c5b41a7afe818234a85d20ff4a38b1",
+    "versions/v2/publication/paper.json": "4464f93e8313e8ffb203ad9f8384712951dec0af63b4050a7365da90e57ada41",
+    "versions/v2/publication/paper.pdf": "b4b28d1bd7cda426d37481e91318edf131c5b41a7afe818234a85d20ff4a38b1",
+    "versions/v2/publication/source.archive": "80a80ddb1885b50e1da525787c20ee0f8bf4f2517806abcedbac96de8c4131ac",
     "versions/v2/source.archive": "80a80ddb1885b50e1da525787c20ee0f8bf4f2517806abcedbac96de8c4131ac"
   },
   "source_commit": "773c37c5dd582f51dc21014f161e0ea271426f3b",
