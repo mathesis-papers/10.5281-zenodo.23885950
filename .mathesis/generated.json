@@ -20,9 +20,9 @@
   "sha256": {
     "CHANGELOG.md": "5f7f5e6e2df628b4fe177f6330479dc584b76a88f3088469819c9503acb365fe",
     "CITATION.cff": "00a5802750dd960ab63909c7a3c45b6d617d991ecf75c89210fb822145437caa",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "3d9df3ae4c13e3fec13d12ac09bef2d5452ff6ded09a7de539d07834e1f48091",
+    "README.md": "5e2fba03af56eaf1df62cf8b3ea56a1bf1fd5b1d55ce84a664bb69f816b2d46f",
     "formalization/nodes.json": "87660649fb2c5515456aa3cb4924d79d03b44603a5daacd6b97585b0d17e3724",
     "manuscript/mixed-state-inverse-sumset/README.md": "39157187b3cda7facd82b98e3f1f73bf8fb27b4e3939aafc5737987d7661a5b6",
     "manuscript/mixed-state-inverse-sumset/manifest.json": "d90d8d4320a731f1eae9d8bd7cf96ff3142b610780e474c4537ea674da615e62",
@@ -34,5 +34,5 @@
     "paper.json": "71ad83dfe8122ee6aa66cff5ead1eac5bc558023a8e252e7ac09b5f6f068156f",
     "paper.pdf": "b4b28d1bd7cda426d37481e91318edf131c5b41a7afe818234a85d20ff4a38b1"
   },
-  "snapshot_identity": "cabb1c33b8a527a6ee00836693b9eecaaead74192818e12aaa57be9f25091aff"
+  "snapshot_identity": "df83cc0c9f9a5302de03b672096c1814e591a1f7af4547309f0912b17f664c25"
 }
