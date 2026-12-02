@@ -33,15 +33,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23885950/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23885950/bu-gu-jaffe-2025-mixed-state-inverse-sumset/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23885950/bu-gu-jaffe-2025-mixed-state-inverse-sumset/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/bu-gu-jaffe-2025-mixed-state-inverse-sumset/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/bu-gu-jaffe-2025-mixed-state-inverse-sumset/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23885950/bu-gu-jaffe-2025-mixed-state-inverse-sumset/slides/) ([sources](books/bu-gu-jaffe-2025-mixed-state-inverse-sumset/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23885950/bu-gu-jaffe-2025-mixed-state-inverse-sumset/films/) ([sources](books/bu-gu-jaffe-2025-mixed-state-inverse-sumset/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/bu-gu-jaffe-2025-mixed-state-inverse-sumset/slides/) ([sources](books/bu-gu-jaffe-2025-mixed-state-inverse-sumset/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/bu-gu-jaffe-2025-mixed-state-inverse-sumset/films/) ([sources](books/bu-gu-jaffe-2025-mixed-state-inverse-sumset/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23885950/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23885950-a-counterexample-to-bu-gu-jaffe-s-expected-mixed-state-inverse-sumset/mathesis-materials.json).
 
 ## Book and formalization
 
